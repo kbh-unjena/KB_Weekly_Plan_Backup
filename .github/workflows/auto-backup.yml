@@ -1,0 +1,38 @@
+name: Firebase Auto Backup
+
+on:
+  schedule:
+    # 매일 한국 시간 새벽 3시에 자동 실행 (UTC 18시)
+    - cron: '0 18 * * *'
+  # 수동으로도 바로 테스트해 볼 수 있게 버튼 추가
+  workflow_dispatch:
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: 저장소 가져오기
+        uses: actions/checkout@v4
+
+      - name: Node.js 설치
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Firebase 도구 설치 및 백업 실행
+        env:
+          FIREBASE_KEY: ${{ secrets.FIREBASE_KEY }}
+        run: |
+          npm install firebase-admin
+          node backup.js
+
+      - name: 백업 파일 저장하기
+        run: |
+          git config user.name "Backup Bot"
+          git config user.email "bot@github.com"
+          git add backup.json
+          git commit -m "자동 백업 완료" || exit 0
+          git push
