@@ -31,6 +31,6 @@ jobs:
         run: |
           git config user.name "Backup Bot"
           git config user.email "bot@github.com"
-          git add firestore_backup.json auth_backup.json
-          git commit -m "DB 및 회원 백업 완료" || exit 0
+          git add firestore_backup.json
+          git commit -m "Firestore 자동 백업 완료" || exit 0
           git push
