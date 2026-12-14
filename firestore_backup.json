@@ -1,0 +1,324 @@
+{
+  "accounts": {
+    "list": {
+      "교무기획부": {
+        "dept": "교무기획부",
+        "hash": "0b9fc25c568cca249c493ddbb7bfe3ccca722c800787a57f9812b04e63e62f57",
+        "name": "교무기획부",
+        "role": "user"
+      },
+      "교육연구부": {
+        "name": "교육연구부",
+        "role": "user",
+        "dept": "교육연구부",
+        "hash": "0b9fc25c568cca249c493ddbb7bfe3ccca722c800787a57f9812b04e63e62f57"
+      },
+      "학생생활안전부": {
+        "dept": "학생생활안전부",
+        "hash": "0b9fc25c568cca249c493ddbb7bfe3ccca722c800787a57f9812b04e63e62f57",
+        "name": "학생생활안전부",
+        "role": "user"
+      },
+      "1학년부": {
+        "name": "1학년부",
+        "role": "user",
+        "dept": "1학년부",
+        "hash": "0b9fc25c568cca249c493ddbb7bfe3ccca722c800787a57f9812b04e63e62f57"
+      },
+      "admin": {
+        "role": "admin",
+        "hash": "fe2416ba1269af417f7b1dbec60e39b22df9ba919eb4977fb66acb539b6ab282"
+      },
+      "3학년부": {
+        "role": "user",
+        "name": "3학년부",
+        "dept": "3학년부",
+        "hash": "0b9fc25c568cca249c493ddbb7bfe3ccca722c800787a57f9812b04e63e62f57"
+      },
+      "행정실": {
+        "name": "행정실",
+        "role": "user",
+        "hash": "0b9fc25c568cca249c493ddbb7bfe3ccca722c800787a57f9812b04e63e62f57",
+        "dept": "행정실"
+      },
+      "2학년부": {
+        "name": "2학년부",
+        "role": "user",
+        "hash": "0b9fc25c568cca249c493ddbb7bfe3ccca722c800787a57f9812b04e63e62f57",
+        "dept": "2학년부"
+      },
+      "진로상담복지부": {
+        "dept": "진로상담복지부",
+        "hash": "0b9fc25c568cca249c493ddbb7bfe3ccca722c800787a57f9812b04e63e62f57",
+        "name": "진로상담복지부",
+        "role": "user"
+      },
+      "체육부": {
+        "dept": "체육부",
+        "hash": "0b9fc25c568cca249c493ddbb7bfe3ccca722c800787a57f9812b04e63e62f57",
+        "name": "체육부",
+        "role": "user"
+      },
+      "교장 / 교감": {
+        "name": "교장 / 교감",
+        "role": "user",
+        "hash": "0b9fc25c568cca249c493ddbb7bfe3ccca722c800787a57f9812b04e63e62f57",
+        "dept": "교장 / 교감"
+      },
+      "기타": {
+        "name": "기타",
+        "role": "user",
+        "hash": "0b9fc25c568cca249c493ddbb7bfe3ccca722c800787a57f9812b04e63e62f57",
+        "dept": "기타"
+      },
+      "과학정보부": {
+        "name": "과학정보부",
+        "role": "user",
+        "hash": "0b9fc25c568cca249c493ddbb7bfe3ccca722c800787a57f9812b04e63e62f57",
+        "dept": "과학정보부"
+      },
+      "보건실": {
+        "hash": "0b9fc25c568cca249c493ddbb7bfe3ccca722c800787a57f9812b04e63e62f57",
+        "dept": "보건실",
+        "name": "보건실",
+        "role": "user"
+      },
+      "방송통신부": {
+        "role": "user",
+        "name": "방송통신부",
+        "dept": "방송통신부",
+        "hash": "0b9fc25c568cca249c493ddbb7bfe3ccca722c800787a57f9812b04e63e62f57"
+      },
+      "창의인성부": {
+        "hash": "0b9fc25c568cca249c493ddbb7bfe3ccca722c800787a57f9812b04e63e62f57",
+        "dept": "창의인성부",
+        "name": "창의인성부",
+        "role": "user"
+      },
+      "인문사회부": {
+        "role": "user",
+        "name": "인문사회부",
+        "dept": "인문사회부",
+        "hash": "0b9fc25c568cca249c493ddbb7bfe3ccca722c800787a57f9812b04e63e62f57"
+      },
+      "교장": {
+        "hash": "0b9fc25c568cca249c493ddbb7bfe3ccca722c800787a57f9812b04e63e62f57",
+        "role": "admin",
+        "dept": ""
+      },
+      "교감": {
+        "hash": "0b9fc25c568cca249c493ddbb7bfe3ccca722c800787a57f9812b04e63e62f57",
+        "role": "admin",
+        "dept": ""
+      },
+      "unjena": {
+        "hash": "514a59972e30acba0ade93c6b330c0bad91216a7deb29e49ffccb2fda6313c44",
+        "role": "user",
+        "dept": "교무기획부",
+        "name": "최명렬"
+      },
+      "교무기획": {
+        "hash": "0b9fc25c568cca249c493ddbb7bfe3ccca722c800787a57f9812b04e63e62f57",
+        "role": "admin",
+        "dept": ""
+      }
+    },
+    "registrations": {}
+  },
+  "dates": {
+    "2026-11-30": {
+      "date": "2026-11-30",
+      "html": "개인체험학습 불가기간(11/30-12/4)"
+    },
+    "2026-12-01": {
+      "date": "2026-12-01",
+      "html": "개인체험학습 불가기간(11/30-12/4)"
+    },
+    "2026-12-02": {
+      "date": "2026-12-02",
+      "html": ""
+    },
+    "2026-12-06": {
+      "date": "2026-12-06",
+      "html": ""
+    },
+    "2026-12-07": {
+      "date": "2026-12-07",
+      "html": "\n\n<p style=\"line-height:1.55;text-align:left;margin-top:0;margin-bottom:0\">\n\n</p><p style=\"line-height:1.55;text-align:left;margin-top:0;margin-bottom:0\">정기(기말)고사(1,2)</p><p style=\"line-height:1.55;text-align:left;margin-top:0;margin-bottom:0\">3학년 현장체험활동(롯데월드)</p><p style=\"line-height:1.55;text-align:left;margin-top:0;margin-bottom:0\">부서별 협의회</p><p></p>\n\n\n\n<p style=\"line-height:1.55;text-align:left;margin-top:0;margin-bottom:0\"></p><p style=\"line-height:1.55;text-align:left;margin-top:0;margin-bottom:0\"></p>\n\n<p style=\"line-height:1.55;text-align:left;margin-top:0;margin-bottom:0\"></p><p style=\"line-height:1.55;text-align:left;margin-top:0;margin-bottom:0\"></p><p style=\"line-height:1.55;text-align:left;margin-top:0;margin-bottom:0\"></p><div style=\"line-height:1.55;text-align:left;margin-top:0;margin-bottom:0\"></div><p style=\"line-height:1.55;text-align:left;margin-top:0;margin-bottom:0\"></p><div style=\"line-height:1.55;text-align:left;margin-top:0;margin-bottom:0\"></div>"
+    },
+    "2026-12-08": {
+      "date": "2026-12-08",
+      "html": "\n\n<p style=\"line-height:1.55;text-align:left;margin-top:0;margin-bottom:0\">정기(기말)고사(1,2)</p><p style=\"line-height:1.55;text-align:left;margin-top:0;margin-bottom:0\">3학년 현장체험활동(학급별 대학 탐방)</p><p style=\"line-height:1.55;text-align:left;margin-top:0;margin-bottom:0\">교과별 협의회</p>\n\n"
+    },
+    "2026-12-09": {
+      "date": "2026-12-09",
+      "html": "<p style=\"line-height:1.55;text-align:left;margin-top:0;margin-bottom:0\">정기(기말)고사(1,2)</p><p style=\"line-height:1.55;text-align:left;margin-top:0;margin-bottom:0\">3학년 현장체험활동(국립중앙박물관)</p><p style=\"line-height:1.55;text-align:left;margin-top:0;margin-bottom:0\">교학공 협의회</p><div></div>"
+    },
+    "2026-12-10": {
+      "date": "2026-12-10",
+      "html": "<p style=\"line-height:1.55;text-align:left;margin-top:0;margin-bottom:0\">정기(기말)고사(1,2)</p><p style=\"line-height:1.55;text-align:left;margin-top:0;margin-bottom:0\">3학년 현장체험활동(영화 관람_롯데시네마)</p><p style=\"line-height:1.55;text-align:left;margin-top:0;margin-bottom:0\">교학공 협의회</p><div></div>"
+    },
+    "2026-12-11": {
+      "date": "2026-12-11",
+      "html": "<p style=\"line-height:1.55;text-align:left;margin-top:0;margin-bottom:0\">정기(기말)고사(1,2)</p><p style=\"line-height:1.55;text-align:left;margin-top:0;margin-bottom:0\">3학년 수능성적 통지일</p><p style=\"line-height:1.55;text-align:left;margin-top:0;margin-bottom:0\">학교 평가 토론회</p><div></div>"
+    },
+    "2026-12-12": {
+      "date": "2026-12-12",
+      "html": ""
+    },
+    "2026-12-13": {
+      "date": "2026-12-13",
+      "html": "방통출석일(1,2학년 현장체험/3학년 출석)"
+    },
+    "2026-12-14": {
+      "date": "2026-12-14",
+      "html": "개인체험학습 불가기간(12/14-12/18)"
+    },
+    "2026-12-15": {
+      "date": "2026-12-15",
+      "html": "3학년 전문 학교 입학 방문 상담<div>헌혈&nbsp;</div>"
+    },
+    "2026-12-18": {
+      "date": "2026-12-18",
+      "html": "2027 정시 진학지도 역량 강화 워크숍(3학년), 세계시민프로젝트 발표회(5팀 선발, 방과후)"
+    },
+    "2026-12-21": {
+      "date": "2026-12-21",
+      "html": "일본자매교방문(21일~23일), 3학년 직업군인의 길(방문 설명회)"
+    },
+    "2026-12-22": {
+      "date": "2026-12-22",
+      "html": ""
+    },
+    "2026-12-23": {
+      "date": "2026-12-23",
+      "html": "금요일 수업"
+    },
+    "2026-12-27": {
+      "date": "2026-12-27",
+      "html": ""
+    },
+    "2026-12-28": {
+      "date": "2026-12-28",
+      "html": "개인체험학습 불가기간(12/28-12/31), 2학년 1대1 맞춤형 컨설팅<span style=\"font-size:10px\">(28일~29일)</span><div>3학년 미니체육대회(강당)</div>"
+    },
+    "2026-12-29": {
+      "date": "2026-12-29",
+      "html": "목요일 수업"
+    },
+    "2026-12-30": {
+      "date": "2026-12-30",
+      "html": "금요일 수업, 3학년 졸업식 예행 연습"
+    },
+    "2026-12-31": {
+      "date": "2026-12-31",
+      "html": "종업식(1,2), 졸업식(3)"
+    },
+    "2027-01-01": {
+      "date": "2027-01-01",
+      "html": ""
+    },
+    "2027-02-02": {
+      "date": "2027-02-02",
+      "html": ""
+    },
+    "2027-03-02": {
+      "date": "2027-03-02",
+      "html": ""
+    },
+    "2027-03-03": {
+      "date": "2027-03-03",
+      "html": ""
+    },
+    "2027-03-04": {
+      "date": "2027-03-04",
+      "html": ""
+    },
+    "2027-03-05": {
+      "date": "2027-03-05",
+      "html": ""
+    },
+    "2027-03-08": {
+      "date": "2027-03-08",
+      "html": ""
+    },
+    "2027-03-09": {
+      "date": "2027-03-09",
+      "html": ""
+    },
+    "2027-03-12": {
+      "date": "2027-03-12",
+      "html": ""
+    },
+    "2027-04-02": {
+      "date": "2027-04-02",
+      "html": ""
+    },
+    "2027-05-02": {
+      "date": "2027-05-02",
+      "html": ""
+    },
+    "2027-06-02": {
+      "date": "2027-06-02",
+      "html": ""
+    },
+    "2027-07-01": {
+      "date": "2027-07-01",
+      "html": ""
+    },
+    "2027-08-01": {
+      "date": "2027-08-01",
+      "html": ""
+    },
+    "2027-09-02": {
+      "date": "2027-09-02",
+      "html": ""
+    },
+    "2027-09-05": {
+      "date": "2027-09-05",
+      "html": ""
+    },
+    "2027-10-02": {
+      "date": "2027-10-02",
+      "html": ""
+    },
+    "2027-11-02": {
+      "date": "2027-11-02",
+      "html": ""
+    },
+    "2027-12-02": {
+      "date": "2027-12-02",
+      "html": ""
+    }
+  },
+  "dows": {
+    "2026-12-14": {
+      "date": "2026-12-14",
+      "html": "월"
+    },
+    "note-2026-12-01": {
+      "date": "2026-12-01",
+      "html": "",
+      "note": true
+    },
+    "note-2027-01-02": {
+      "date": "2027-01-02",
+      "html": "",
+      "note": true
+    },
+    "note-2027-03-26": {
+      "date": "2027-03-26",
+      "html": "<div><span style=\"color:rgb(224, 49, 49);font-size:14px\"><b>재량휴일</b></span></div>",
+      "note": true
+    }
+  },
+  "locks": {
+    "months": {},
+    "weeks": {
+      "2027-01-2": true,
+      "2026-12-1": true,
+      "2026-12-2": true
+    }
+  },
+  "weeks": {}
+}
